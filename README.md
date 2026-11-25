@@ -39,8 +39,22 @@ One thing I would change: I would add a second chart showing each generation’s
 
 
 
+November 24, 2026 · Brand Standard Application in Tableau
 
+Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan,
+Editorial Director for IMDb Originals: should IMDb fund a recurring series on
+non-English-language movies, and which languages should it feature first?
 
+[Tableau workbook]https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17955824376050/DesignJustification?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+One thing I'd change: I would check how each field was built before writing any
+calculations. "Number of titles" was already an aggregate, so my first formulas errored
+and "votes per movie" looked inflated until I checked for repeated rows.
+
+AI use: Claude (Anthropic) helped me troubleshoot Tableau calculated fields and draft
+my design justification,
+
+November 24, 2026. I checked every number against my charts.
 
 
 
