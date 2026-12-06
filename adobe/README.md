@@ -8,6 +8,7 @@ Nov 2, 2026 · Data Storytelling with Adobe Express
 Work sample for Sam Okafor, Chief Credit Officer at Bear Down Bank: keep the minimum FICO score for the Wildcat Rewards offer at 670.
 
 ADOBE EXPRESS LINK: https://express.adobe.com/id/urn:aaid:sc:US:7aaaaff1-409a-421a-91e7-2c7555b84ded?invite=true&accept=true&promoid=Z2G1FQKR&mv=other
+
 PDF LINK : https://github.com/ageorge4-cyber/mis561-portfolio/blob/main/adobe/George-data-storytelling.pdf
 
 Design choice: I used a bar chart of heavy-debt share by FICO band with the 670 minimum marked, because the case for keeping 670 rests on 44.0% of customers below it owing more than twice their annual income, versus 16.3% at 670 and above. I considered a histogram of customer counts by score, but it shows how many customers sit below 670, not whether they carry more debt. I removed the patterned purple background and the textured color bands behind the wordmark and footer, because Sam will scan this page once and a plain white field lets the eye go straight to the 670 line while keeping all text in high-contrast navy and white.
@@ -38,6 +39,7 @@ November 17, 2026 · Product Pitch with Generative AI in Adobe Express
 Pitch to Sam Okafor, Chief Credit Officer at Bear Down Bank: approve a six-week first phase to test the Wildcat Rewards FICO minimum against actual losses before lowering it from 670.
 
 Pitch deck (PDF): https://github.com/ageorge4-cyber/mis561-portfolio/blob/f53ad5904365020592360c6938a82b2fa6f858b8/adobe/george-product-pitch.pdf
+
 Adobe Express : https://new.express.adobe.com/id/urn:aaid:sc:US:5a193814-39f1-51db-9c11-7ed80f16bdcc?invite=true&accept=true&promoid=Z2G1FQKR&mv=other
 
 Toughest objection: “Heavy debt isn’t a loss rate, so why spend six weeks instead of just deciding now?” Slide 6 answers it: the extract has no delinquency or default data, and 61-63% of the customers a lower minimum would add (74 of 119 at 660, 150 of 240 at 650, 188 of 308 at 640) aren’t heavily indebted. The first phase gets the loss history that shows how much of the 44.0% vs. 16.3% gap is real risk.
