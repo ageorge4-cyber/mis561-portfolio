@@ -1,6 +1,3 @@
-
-
-
 Adobe Express work samples 
 
 Nov 2, 2026 · Data Storytelling with Adobe Express
@@ -9,11 +6,9 @@ Work sample for Sam Okafor, Chief Credit Officer at Bear Down Bank: keep the min
 
 ADOBE EXPRESS LINK: https://express.adobe.com/id/urn:aaid:sc:US:7aaaaff1-409a-421a-91e7-2c7555b84ded?invite=true&accept=true&promoid=Z2G1FQKR&mv=other
 
-PDF LINK : https://github.com/ageorge4-cyber/mis561-portfolio/blob/main/adobe/George-data-storytelling.pdf
+PDF LINK : https://github.com/ageorge4-cyber/mis561-portfolio/blob/main/adobe/George%20-%20Data%20-%20Storytelling.pdf
 
 Design choice: I used a bar chart of heavy-debt share by FICO band with the 670 minimum marked, because the case for keeping 670 rests on 44.0% of customers below it owing more than twice their annual income, versus 16.3% at 670 and above. I considered a histogram of customer counts by score, but it shows how many customers sit below 670, not whether they carry more debt. I removed the patterned purple background and the textured color bands behind the wordmark and footer, because Sam will scan this page once and a plain white field lets the eye go straight to the 670 line while keeping all text in high-contrast navy and white.
-
-Training completed: [date you finished the Adobe training]
 
 AI use: Claude (Anthropic), Claude Sonnet 5.5, Nov 2, 2026. Prompt: Chose from buttons: “Keep the minimum at 670”
 “tell me what to do step by step”
