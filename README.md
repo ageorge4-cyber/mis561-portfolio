@@ -8,7 +8,9 @@ MSMIS candidate at the University of Arizona and Junior Developer with expertise
 Connect with me:
 
 Tableau Public : https://public.tableau.com/app/profile/annie.george8058/vizzes
+
 GitHub : https://github.com/ageorge4-cyber/mis561-portfolio/tree/main
+
 LinkedIn : www.linkedin.com/in/annie-george-310510347
 
 Featured Work
