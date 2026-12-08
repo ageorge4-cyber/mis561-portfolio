@@ -1,69 +1,89 @@
-# mis561-portfolio
+Annie George | Business Analytics Portfolio
+A portfolio of my work in business analytics, data visualization, business intelligence, and data storytelling, completed for the University of Arizona's MIS 561 course.
 
+About Me
 
+MSMIS candidate at the University of Arizona and Junior Developer with expertise in cloud, data, and web development, eager to bridge business and technology. Currently a Data Warehouse Intern at Honeywell Aerospace, implementing data masking with the security team and building an AI bot for Snowflake. Previously an AWS intern, I contributed to Redshift optimization and proposed AI engine improvements. I also built a CIS student portal with React.js, Flask, and MongoDB. Skilled in Python, SQL, JavaScript, and AWS Lambda. AWS Certified Cloud Practitioner and Solutions Architect – Associate. B.S. in CIS and Business Administration, University of Houston.
 
+Connect with me:
 
-MIS 561 Data Visualization Initial E-Commerce Profitability Analysis, You have been given the company's order extract and asked to make sense of it., https://public.tableau.com/views/MIS561_flex_as3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link , I would most definitely read the fine print , soemtimes me missing those fine detials made me waste a significant amount of time re reviewing cause it didn't look correct.
+Tableau Public : https://public.tableau.com/app/profile/annie.george8058/vizzes
+GitHub : https://github.com/ageorge4-cyber/mis561-portfolio/tree/main
+LinkedIn : www.linkedin.com/in/annie-george-310510347
 
-MIS 561 Data Visualization Initial E-Commerce Profitability Analysis Pt 2 , You have been given the company's order extract and asked to make sense of it., https://public.tableau.com/views/AdvancinginExcelandTableau-Pt2-AnnieGeorge/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link, I would most definitely read the fine print , soemtimes me missing those fine detials made me waste a significant amount of time re reviewing cause it didn't look correct.
+Featured Work
+These three projects reflect my work on business profitability, operational decision-making, and customer analysis.
 
+1. Initial E-Commerce Profitability Analysis
 
-DataCamp : Introduction to Power BI completed on Sept 29th, edited on Oct 5th to get points ; https://public.tableau.com/shared/KCRBNHGWZ?:display_count=n&:origin=viz_share_link
+Project: Develop a basic profitability set of dashboards
 
-CAPTION: One task Power BI handles automatically that I did by hand in Flex 3 was combining separate tables into one analysis-ready table. I joined the tables manually and then reconciled the row counts afterward to confirm that no records had been dropped or duplicated. Power BI detects matching fields and links the tables in its data model, so nothing has to be merged or recounted. For a task like this I would choose Power BI next time, mainly because the relationships persist when the data refreshes, so a monthly update wouldn't require rebuilding the join. I would still spot-check the totals it produces, since automatic matching can link the wrong fields.
+Tableau Workbook Link: https://public.tableau.com/app/profile/annie.george8058/viz/SouthwestOfficeSolutionsE-CommerceProfitabilityExplorer/ExploratoryDash
 
+What I would change:  If I did it again, I'd write the info button documentation and add the logo early instead of at the end, so my record counts and AI note are complete the first time.
 
-DataCamp: Introduction to DAX in Power BI competed on Sept 29th , edited Oct 5th  ;  https://public.tableau.com/shared/SPFHY7FDH?:display_count=n&:origin=viz_share_link
+2. Account Profitability and Service Tiers
 
-CAPTION: In Flex 4, I calculated each self-serve customer's net margin by adding up the margin on all of their order lines (revenue minus cost) and then subtracting the cost to serve per account, which was not in the transaction data. In Power BI I would build it as a measure, not a calculated column, because it has to be summed at the customer level and recalculated for whatever date range or segment the reader selects. A calculated column would sit on each order line, where the one-time account cost would be repeated on every row or have no sensible place to go. If that number lives in the model, Anita or Marcus can filter to any time period or customer group in a meeting and see which accounts lose money, without waiting for me to re-run the pivot tables. They also get a list that updates when new orders arrive, so the retire-or-keep decision is never based on last quarter's numbers.
+Project: Analyze account-level net contributions and service tiers to determine where Southwest Office Solutions is losing money and recommend policy changes
 
-Data Camp: Data Visualization in Power BI ; COmpleted on Oct 12 ; https://public.tableau.com/views/PowerBI-DataCampTrainingCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+Tableau Workbook Link : https://public.tableau.com/app/profile/annie.george8058/viz/SouthwestOfficeSolutionsAccountProfitability/AccountPortfolioDashboard
 
-CAPTION: Sarah, I’m ready for BI work at Southwest because I’ve done by hand what Power BI makes durable. I joined separate tables manually, then reconciled row counts to prove no records were dropped or duplicated. In Power BI that becomes a relationship that survives refresh, though I’d still spot-check totals, since automatic matching can mislink fields. I also calculated each self-serve customer’s net margin: order-line margin minus a per-account cost to serve that wasn’t in the transaction data. I’d rebuild it as a DAX measure, not a calculated column, which would repeat that account cost on every order line. Anita and Marcus could filter by date or segment and see which accounts lose money.
+What I would change: If I did this again, I'd check my recommendation against net contribution before building the chart. I started out recommending to retire Self-Serve because it had the lowest revenue, but the data showed it was profitable. Looking at the numbers first would have saved me a full rebuild.
 
-I’d use Excel for one-off questions that need cell-by-cell auditing, Tableau when an analyst is chasing an unexpected pattern, and Power BI for a governed model refreshing on schedule for many readers. My gap: I’ve never published to the Power BI Service or maintained a report others depend on. I’d publish a small report, schedule its refresh, and ask a user what confused them.
+3. Bear Down Bank Card Portfolio – Contactless Readiness
 
-** I used generative AI (Claude) to help draft and edit this entry; the examples and judgments are my own.
+Project: Decide which group of non-contactless cards Bear Down Bank should replace early this quarter, so the single batch delivers the most customer value without spending money on cards that are about to expire and get replaced automatically anyway.
 
-Card Portfolio Review – Contactless Readiness, Which one batch of non-contactless cards should Renee’s team replace early this quarter to get tap-to-pay out to customers without wasting money?, https://public.tableau.com/views/CarPortfolioReview-ContactlessReadiness/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-, I’d add a small label on the chart showing how much money the 1,253 automatic replacements would waste if they got replaced early. Right now the chart makes the 229 bar look like the obvious pick, but it doesn’t show what the other bars would cost if she chose them. Seeing that number would make the decision feel even easier for Renee.
+Card Portfolio Review - Contactless Readiness : https://public.tableau.com/app/profile/annie.george8058/viz/CardPortfolioReview-ContaclessReadiness/ExploratoryDash
 
+What I would change: If I did this again, I'd decide on my color plan before building anything. I used two shades of blue at first, and it took a revision to see that one blue and gray would pull attention to the 229 cards much better. I'd also collapse the info button before publishing, since that's what viewers see first.
 
+More Work
 
-Card Growth Analysis – Wildcat Rewards Offer ; Business question: Which single customer group should receive the one Wildcat Rewards pilot mailing, and how many customers in that group qualify at the 670 FICO cutoff? ; Tableau Public workbook: https://public.tableau.com/views/CardGrowthAnalyst-WildcatRewardsOffer/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+In addition to my featured projects, I have completed other assignments involving profitability analysis, business intelligence, data storytelling, and dashboard design.
 
+Bear Down Bank - Wildcat Rewards Card: Who Can We Pre-Approve? 
 
+Project: Determine which customer segment should Bear Down Bank target for its initial Wildcat Rewards pre-approved credit card pilot mailing to maximize conversion efficiency at a 670 FICO cutoff
 
+Card Growth Analyst - Wildcat Rewards Offer: https://public.tableau.com/app/profile/annie.george8058/viz/CardGrowthAnalyst-WildcatRewardsOffer/ExploratoryDashboard#2
 
-One thing I would change: I would add a second chart showing each generation’s total customer count next to its eligible count, so the VP can see at a glance that Gen Z’s 26.4% share comes from a group large enough to support a real pilot.
+What I would change: If I were to do this again, I would experiment with adding an interactive demographic parameter to let decision-makers drill down into individual cities within top-performing state markets.
 
+IMDb – Brand Standard Application
 
+Rebranded a public IMDb movie dashboard and developed a business brief for the VP of Advertising Sales to identify which genres should lead the next advertising pitch.
 
-November 24, 2026 · Brand Standard Application in Tableau
+Tableau Workbook Link: https://public.tableau.com/app/profile/annie.george8058/viz/DataPlusMovies2000-2023_17955824376050/DataMoviesIMDBDashboard
 
-Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan,
-Editorial Director for IMDb Originals: should IMDb fund a recurring series on
-non-English-language movies, and which languages should it feature first?
+Adobe Express – Data Storytelling and Product Pitch
 
-[Tableau workbook]https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17955824376050/DesignJustification?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+Created an infographic and a product pitch for Bear Down Bank, communicating an early-replacement recommendation for 229 non-contactless cards expiring in 7 to 12 months at a total cost of $1,832.
 
-One thing I'd change: I would check how each field was built before writing any
-calculations. "Number of titles" was already an aggregate, so my first formulas errored
-and "votes per movie" looked inflated until I checked for repeated rows.
+Explore Adobe Projects: https://github.com/ageorge4-cyber/mis561-portfolio/tree/main/adobe
 
-AI use: Claude (Anthropic) helped me troubleshoot Tableau calculated fields and draft
-my design justification,
+Training and Credentials
 
-November 24, 2026. I checked every number against my charts.
+Power BI – DataCamp 
+Introduction to Power BI --> Completed Sep 29th
+Introduction to DAX in Power BI --> Completed Sep 29th
+Data Visualization in Power BI --> Completed Oct 12th
 
+Power BI Certificates : https://github.com/ageorge4-cyber/mis561-portfolio/tree/main/PowerBI
 
+Adobe Express
+Data Storytelling with Adobe Express
+Product Pitch with Generative AI in Adobe Express
+Additional Adobe training and badges
+View Adobe Work and Credentials: https://github.com/ageorge4-cyber/mis561-portfolio/tree/main/adobe
 
+How I Use AI
 
+I use generative AI as a support tool during my analysis work, not as a replacement for my own thinking. It helps me brainstorm ideas, tighten the wording in my presentations, get feedback on my dashboard designs, work through calculation problems, and explain my business recommendations more clearly.
 
+I don't take AI suggestions at face value. I double-check my calculations, compare anything I'm unsure about against the original data, and decide for myself whether a suggestion actually makes the analysis better. The final work and its accuracy are my responsibility.
 
-
-
-
+Explore my AI Fluency certificate and AI-related coursework: https://github.com/ageorge4-cyber/mis561-portfolio/tree/main/AI
 
 
 
