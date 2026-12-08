@@ -68,7 +68,9 @@ Training and Credentials
 
 Power BI – DataCamp 
 Introduction to Power BI --> Completed Sep 29th
+
 Introduction to DAX in Power BI --> Completed Sep 29th
+
 Data Visualization in Power BI --> Completed Oct 12th
 
 Power BI Certificates : https://github.com/ageorge4-cyber/mis561-portfolio/tree/main/PowerBI
